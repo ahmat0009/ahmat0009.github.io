@@ -1,0 +1,853 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ahmat Bahar Issack</title>
+<meta name="claude:search" content="Portfolio personnel d'un étudiant en Licence 3 génie électrique et énergies renouvelables, sous forme de site vitrine ou CV en ligne. On y parcourt son profil, ses compétences filtrables, son parcours, ses projets (application de dimensionnement solaire, site web d'agence, supports de communication), ses services et ses coordonnées. Thème sombre bleu-vert et or, fond animé de réseau électrique, nom en dégradé, texte qui s'écrit, cartes en verre.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE occasion : portfolio vitrine, énergique et soigné, dans l'esprit sombre et lumineux demandé
+   IDEA un réseau électrique de nuit : des nœuds reliés où circulent des impulsions dorées, l'énergie qui part du soleil
+   PICTURE fond animé du réseau + photo de chantier dans un anneau d'énergie, puis le schéma unifilaire d'une vraie installation
+   COLOUR nuit bleu-vert #03161A, verre translucide, or du CV #F2A73B, aigue-marine #35D0BA, blanc
+   TYPE Sora (titres) + Inter (texte)
+   LAYOUT ordinateur : texte à gauche, photo à droite ; téléphone : nom, rôle, boutons, photo ; sections centrées en titres, contenus en grilles */
+:root{color-scheme:dark;--bg:#03161A;--bg2:#062429;--panel:#0A272C;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.07);--line:rgba(255,255,255,.1);--ink:#ECF5F3;--muted:#A3BFBC;--dim:#7C9C99;--gold:#F2A73B;--sun:#FFD98A;--copper:#E8783A;--aqua:#35D0BA;--on-gold:#1E1405;--f-d:"Sora","Segoe UI",system-ui,sans-serif;--f-b:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--grad:linear-gradient(120deg,#FFE29A 0%,#F2A73B 45%,#E8783A 100%);--grad2:linear-gradient(120deg,#ECF5F3 0%,#7FE3D4 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.65 var(--f-b);overflow-x:clip;background:radial-gradient(900px 600px at 85% -5%,rgba(242,167,59,.16),transparent 60%),radial-gradient(800px 700px at -10% 30%,rgba(53,208,186,.10),transparent 60%),linear-gradient(180deg,#03161A 0%,#05202A 50%,#03161A 100%);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:#041a1f}
+#net{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,.nav,footer{position:relative;z-index:1}
+h1,h2,h3,h4{font-family:var(--f-d);margin:0;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+p,ul,ol,dl,dd,figure{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(52px,6.5vw,92px)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{text-align:center;display:grid;gap:12px;justify-items:center;margin-bottom:clamp(36px,5vw,56px)}
+.head h2{font-size:clamp(32px,4.2vw,50px);font-weight:800;background:var(--grad2);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.head p{color:var(--muted);font-size:17px;max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font:600 15.5px/1.2 var(--f-b);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--grad);color:var(--on-gold);box-shadow:0 10px 30px -8px rgba(242,167,59,.65)}
+.btn-gold:hover{box-shadow:0 14px 40px -6px rgba(242,167,59,.8)}
+.btn-glass{background:var(--glass);border-color:var(--line);color:var(--ink)}
+.btn-glass:hover{border-color:rgba(242,167,59,.6)}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(242,167,59,.45);box-shadow:0 20px 50px -24px rgba(242,167,59,.35)}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:500;background:var(--glass2);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(53,208,186,.18)}
+
+/* Navigation */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(3,22,26,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 16px var(--f-d)}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--grad);color:var(--on-gold);font:800 14px var(--f-d);box-shadow:0 6px 18px -6px rgba(242,167,59,.7)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{flex:none;position:relative;padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500}
+.links a:hover{color:var(--ink)}
+.links a[aria-current="true"]{color:var(--ink)}
+.links a[aria-current="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--grad)}
+.menu-btn{display:none;margin-left:auto;appearance:none;background:var(--glass2);border:1px solid var(--line);color:var(--ink);width:44px;height:44px;border-radius:12px;cursor:pointer;place-items:center}
+
+/* Accueil */
+.hero{padding-block:clamp(40px,7vw,96px) clamp(48px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;min-height:min(78svh,720px)}
+.hero-text{display:grid;gap:20px;justify-items:start}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.hero h1{font-size:clamp(46px,7vw,88px);font-weight:800;line-height:1.02;letter-spacing:-.035em}
+.hero h1 span{display:block}
+.degree{font:600 clamp(18px,1.9vw,23px)/1.35 var(--f-d);color:var(--ink);letter-spacing:-.01em}
+.degree em{font-style:normal;color:var(--gold)}
+.typing{font-size:clamp(17px,1.6vw,20px);color:var(--muted);min-height:1.65em}
+.typing b{color:var(--aqua);font-weight:600}
+.caret{display:inline-block;width:2px;height:1.1em;margin-left:3px;background:var(--gold);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pitch{color:var(--muted);font-size:17px;max-width:54ch}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--glass);border:1px solid var(--line);color:var(--ink);transition:transform .2s,border-color .2s,color .2s}
+.socials a:hover{transform:translateY(-3px);border-color:var(--gold);color:var(--gold)}
+.photo-zone{position:relative;justify-self:center;width:min(100%,380px)}
+.ring{position:relative;border-radius:34px;padding:4px;overflow:hidden;isolation:isolate;box-shadow:0 30px 80px -30px rgba(242,167,59,.55),0 0 0 1px var(--line)}
+.ring::before{content:"";position:absolute;inset:-50%;z-index:-1;background:conic-gradient(from 0deg,#F2A73B,#35D0BA,#FFE29A,#E8783A,#F2A73B);animation:spin 7s linear infinite}
+.ring img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 35%;border-radius:30px;background:var(--panel)}
+@keyframes spin{to{transform:rotate(1turn)}}
+.float{position:absolute;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:14px;background:rgba(6,36,41,.88);border:1px solid var(--line);font-size:13.5px;font-weight:600;white-space:nowrap;box-shadow:0 12px 30px -12px rgba(0,0,0,.6);animation:bob 5s ease-in-out infinite}
+.float .ic{width:18px;height:18px;color:var(--gold)}
+.f1{left:-34px;top:16%}
+.f2{right:-26px;top:46%;animation-delay:-1.6s}
+.f3{left:-14px;bottom:8%;animation-delay:-3.2s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* À propos */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,48px);align-items:start}
+.about-text{display:grid;gap:16px;font-size:17px;color:var(--muted)}
+.about-text strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+.fact{display:flex;gap:14px;align-items:flex-start;padding:16px}
+.fact .ic-box{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(242,167,59,.12);color:var(--gold);flex:none}
+.fact b{display:block;font-family:var(--f-d);font-size:15.5px;color:var(--ink)}
+.fact span{font-size:14px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stat{padding:24px 20px;text-align:center}
+.stat b{display:block;font:800 clamp(40px,4.5vw,54px)/1 var(--f-d);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted)}
+.schema-card{margin-top:clamp(28px,4vw,44px);padding:clamp(18px,3vw,28px);background:var(--panel);border:1px solid var(--line);border-radius:22px}
+.schema-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline;margin-bottom:8px}
+.schema-top h3{font-size:21px}
+.schema-top p{color:var(--muted);font-size:14.5px}
+.schema-top a{color:var(--gold)}
+.fig{position:relative;height:290px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.schema text{font-family:var(--f-b);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.schema .lb{font-size:14px;font-weight:600;fill:var(--ink)}
+.schema .sm{font-size:13px;fill:var(--muted)}
+.schema .cb{font-size:13px;font-weight:600;fill:var(--gold)}
+.schema .pm{font-size:13px;font-weight:700;fill:var(--muted)}
+.schema .sun{fill:var(--gold)}
+.schema .ray-s{stroke:var(--gold);stroke-width:2.5;stroke-linecap:round}
+.schema .panel,.schema .box{fill:#0F363C;stroke:#CFE6E2;stroke-width:1.5}
+.schema .cell{stroke:#7FA9A4;stroke-width:1;fill:none}
+.schema .thin{stroke:#CFE6E2;stroke-width:1.6;fill:none;stroke-linecap:round}
+.schema .plate{stroke:#CFE6E2;stroke-linecap:round}
+.schema .door,.schema .bulb{fill:var(--gold)}
+.schema .flow{stroke:var(--gold);stroke-width:3;fill:none;stroke-dasharray:7 7;animation:flow 1s linear infinite}
+.schema .photon{stroke:var(--sun);stroke-width:2.2;fill:none;stroke-dasharray:1 7;stroke-linecap:round;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-14}}
+
+/* Filtres */
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:32px}
+.filters button{appearance:none;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--glass);border:1px solid var(--line);color:var(--muted);font:500 14.5px var(--f-b);cursor:pointer;min-height:42px}
+.filters button:hover{color:var(--ink);border-color:rgba(242,167,59,.5)}
+.filters button[aria-pressed="true"]{background:var(--grad);color:var(--on-gold);border-color:transparent;font-weight:600;box-shadow:0 8px 24px -8px rgba(242,167,59,.6)}
+
+/* Compétences */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.skill{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:20px}
+.skill .ic-box{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,rgba(242,167,59,.18),rgba(53,208,186,.12));color:var(--sun)}
+.skill b{display:block;font-family:var(--f-d);font-size:16px;line-height:1.3}
+.skill span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.skill .tag{display:inline-block;margin-top:10px;font-style:normal;font-size:12.5px;font-weight:600;color:var(--aqua);letter-spacing:.01em}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.duo>.card{padding:24px}
+.duo h3{font-size:19px;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.duo h3 .ic{color:var(--gold)}
+.langs{display:grid;gap:16px}
+.lg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.lg strong{font-weight:600}
+.lg span{font-size:14px;color:var(--muted)}
+.lg i{grid-column:1/-1;height:8px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.lg i b{display:block;height:100%;border-radius:999px;background:var(--grad)}
+.likes{display:flex;flex-wrap:wrap;gap:10px}
+.likes .chip{padding:10px 16px;font-size:14.5px}
+.likes .ic{width:18px;height:18px;color:var(--aqua)}
+
+/* Parcours */
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.paths h3{display:flex;align-items:center;gap:12px;font-size:24px;margin-bottom:24px}
+.paths h3 .ic-box{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--grad);color:var(--on-gold)}
+.tl{list-style:none;padding:0;display:grid;gap:18px;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;width:2px;background:linear-gradient(var(--gold),var(--aqua) 70%,transparent)}
+.tl>li{position:relative;padding-left:38px}
+.tl>li::before{content:"";position:absolute;left:2px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 14px rgba(242,167,59,.7)}
+.tl .card{padding:20px 22px;display:grid;gap:6px}
+.tl-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.tl h4{font-size:17.5px;line-height:1.3}
+.when{font-size:13.5px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.org{color:var(--aqua);font-weight:600;font-size:15px}
+.meta{font-size:14px;color:var(--muted)}
+.tl ul{padding-left:18px;display:grid;gap:4px;font-size:15px;color:var(--muted);margin-top:4px}
+.tl ul li::marker{color:var(--gold)}
+
+/* Projets */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project{display:grid;gap:16px;align-content:start;padding:18px;overflow:hidden}
+.project.wide{grid-column:1/-1;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:center;padding:clamp(18px,2.4vw,26px)}
+.shot{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);text-decoration:none;background:#0d2226}
+.shot-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#0b2a2f;color:var(--muted);font-size:12.5px}
+.shot-bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.2)}
+.shot-bar span{margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shot img{display:block;width:100%;height:auto}
+.art{height:200px;border-radius:14px;background:linear-gradient(135deg,rgba(242,167,59,.10),rgba(53,208,186,.08));border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.art svg{width:100%;height:100%}
+.art .ink{stroke:#CFE6E2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art .fill{fill:#CFE6E2}
+.art .soft{fill:#0C2C31}
+.art .gold{fill:var(--gold)}
+.p-body{display:grid;gap:12px;padding:4px 6px}
+.p-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:rgba(53,208,186,.12);color:var(--aqua)}
+.status.wip{background:rgba(242,167,59,.14);color:var(--sun)}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.project h3{font-size:clamp(22px,2.4vw,28px)}
+.project p{color:var(--muted)}
+.techs{display:flex;flex-wrap:wrap;gap:8px}
+.techs span{font-size:13px;font-weight:500;padding:4px 11px;border-radius:8px;background:rgba(53,208,186,.08);border:1px solid rgba(53,208,186,.25);color:#9FE7DB}
+.p-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc{padding:28px 24px;display:grid;gap:14px;align-content:start}
+.svc .ic-box{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--grad);color:var(--on-gold);box-shadow:0 12px 30px -10px rgba(242,167,59,.6)}
+.svc .ic-box .ic{width:26px;height:26px}
+.svc h3{font-size:21px}
+.svc p{color:var(--muted);font-size:15.5px}
+.svc ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15px}
+.svc li{display:flex;gap:10px;align-items:flex-start}
+.svc li .ic{width:18px;height:18px;color:var(--aqua);margin-top:3px}
+.svc .proof{font-size:13.5px;color:var(--gold);font-weight:600}
+.cta-row{display:flex;justify-content:center;margin-top:36px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact-text{display:grid;gap:18px;justify-items:start}
+.contact-text h2{font-size:clamp(32px,4.2vw,50px);font-weight:800}
+.contact-text p{color:var(--muted);font-size:17px;max-width:46ch}
+.clist{list-style:none;padding:8px;display:grid}
+.clist li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px;border-radius:14px}
+.clist li+li{border-top:1px solid var(--line)}
+.clist .ic-box{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(242,167,59,.12);color:var(--gold)}
+.clist small{display:block;font-size:13px;color:var(--muted)}
+.clist a,.clist strong{font-weight:600;font-size:16px;text-decoration:none;overflow-wrap:anywhere;color:var(--ink)}
+.clist a:hover{color:var(--gold)}
+.copy{appearance:none;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;min-height:36px;border-radius:999px;background:var(--glass2);border:1px solid var(--line);color:var(--ink);font:600 13px var(--f-b);cursor:pointer}
+.copy:hover{border-color:var(--gold)}
+.copy .ic{width:15px;height:15px}
+footer{border-top:1px solid var(--line);background:rgba(3,22,26,.8)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:center;padding-block:26px calc(26px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:var(--ink);text-decoration:none}
+footer a:hover{color:var(--gold)}
+
+/* Écrans moyens et téléphones */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);min-height:0}
+  .photo-zone{width:min(100%,330px)}
+  .about,.contact{grid-template-columns:minmax(0,1fr)}
+  .services{grid-template-columns:minmax(0,1fr)}
+  .project.wide{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .menu-btn{display:grid}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px max(16px,env(safe-area-inset-right,0px)) 14px max(16px,env(safe-area-inset-left,0px));background:rgba(3,22,26,.97);border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  .links a{padding:12px 10px;font-size:16px}
+  .links a[aria-current="true"]::after{left:10px;right:auto;width:28px;bottom:6px}
+}
+@media (max-width:760px){
+  .projects,.paths,.duo,.facts{grid-template-columns:minmax(0,1fr)}
+  .f1{left:-6px}.f2{right:-6px}.f3{left:4px}
+}
+@media (max-width:420px){
+  .stats{gap:10px}
+  .stat{padding:18px 10px}
+  .clist li{grid-template-columns:auto minmax(0,1fr)}
+  .clist .copy{grid-column:2;justify-self:start}
+  .logo span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ring::before,.float,.caret,.schema .flow,.schema .photon{animation:none}
+  .btn,.card,.socials a{transition:none}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><path d="M5 4h16l-2 11H3z"/><path d="M4 9.5h16M10 4 8.7 15M16 4l-1.3 11M9 20h6M12 15v5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></symbol>
+    <symbol id="i-inverter" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M6 18 18 6M7 8h4M7 10.5h4M13 15.5q1.5-2.2 3 0t3 0"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M15 4a5 5 0 0 0-4.6 6.9L3 18.3 5.7 21l7.4-7.4A5 5 0 0 0 20 9l-3 1-2-2 1-3z"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="m12 17 4-5"/><circle cx="12" cy="17" r="1.6"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+    <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M22 20a6 6 0 0 0-4-5.7"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4M9 12h6M9 16h6"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V3M5 4h12l-2 4 2 4H5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.4 3.3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1a4 4 0 0 1-2-2l1-1-1-2z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10M18 9c0 5-7 4-11 8"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8C20 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10zM12 3v4M16 10l4.5-1.5M8 10 3.5 8.5M9.5 14.5 7 19M14.5 14.5 17 19"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13.5h.01"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </defs>
+</svg>
+
+<canvas id="net" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#accueil"><b>AB</b><span>Ahmat Bahar Issack</span></a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="links" aria-label="Ouvrir le menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <nav class="links" id="links" aria-label="Sections">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="avail"><span class="dot"></span>Disponible pour un stage</span>
+      <h1 class="grad"><span>Ahmat</span><span>Bahar Issack</span></h1>
+      <p class="degree">Licence 3 · <em>Génie électrique et énergies renouvelables</em></p>
+      <p class="typing" aria-label="Je dimensionne des installations solaires, je programme des onduleurs hybrides, je crée des sites et des applications web, je conçois des supports de communication">Je <b id="typed">dimensionne des installations solaires</b><span class="caret" aria-hidden="true"></span></p>
+      <p class="pitch">Étudiant à l'ESTM de Dakar, je conçois des installations solaires fiables et les outils numériques qui les rendent simples à chiffrer.</p>
+      <div class="row" style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-gold" href="#projets">Voir mes projets<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-glass" href="#contact">Me contacter</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/ahmat-bahar-issack" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>
+        <a href="https://github.com/ahmat0009" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic"><use href="#i-git"/></svg></a>
+        <a href="https://wa.me/221776880337" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-chat"/></svg></a>
+        <a href="mailto:ahmatbahar@icloud.com" aria-label="E-mail"><svg class="ic"><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <div class="photo-zone">
+      <div class="ring"><img src="photo.jpg" alt="Ahmat Bahar Issack sur un chantier, avec un casque de sécurité et un gilet haute visibilité" width="600" height="800"></div>
+      <span class="float f1"><svg class="ic"><use href="#i-panel"/></svg>Solaire photovoltaïque</span>
+      <span class="float f2"><svg class="ic"><use href="#i-bolt"/></svg>Électrotechnique</span>
+      <span class="float f3"><svg class="ic"><use href="#i-cap"/></svg>ESTM Dakar</span>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>À propos de moi</h2>
+      <p>Du soleil à la prise : comprendre, dimensionner et faire fonctionner l'énergie.</p>
+    </div>
+    <div class="about">
+      <div>
+        <div class="about-text">
+          <p>Je suis <strong>Ahmat Bahar Issack</strong>, étudiant en <strong>Licence 3 Génie électrique et énergies renouvelables</strong> à l'ESTM de Dakar. Motivé et sérieux, je m'intéresse particulièrement aux installations électriques, à l'exploitation des centrales électriques et aux systèmes solaires photovoltaïques.</p>
+          <p>Dynamique, adaptable et doté d'un bon esprit d'équipe, je souhaite mettre mes connaissances en pratique à travers un stage professionnel.</p>
+        </div>
+        <div class="facts">
+          <div class="fact card"><span class="ic-box"><svg class="ic"><use href="#i-cap"/></svg></span><div><b>ESTM Dakar</b><span>Licence 3, en cours jusqu'en 2027</span></div></div>
+          <div class="fact card"><span class="ic-box"><svg class="ic"><use href="#i-panel"/></svg></span><div><b>Formation PV hybride</b><span>EWES, Koudougou (Burkina Faso)</span></div></div>
+          <div class="fact card"><span class="ic-box"><svg class="ic"><use href="#i-pin"/></svg></span><div><b>Basé à Dakar</b><span>Sénégal</span></div></div>
+          <div class="fact card"><span class="ic-box"><svg class="ic"><use href="#i-flag"/></svg></span><div><b>Nationalité tchadienne</b><span>Bac obtenu à N'Djamena</span></div></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat card"><b data-count="3">3</b><span>projets réalisés ou en cours</span></div>
+        <div class="stat card"><b data-count="2">2</b><span>expériences professionnelles</span></div>
+        <div class="stat card"><b data-count="3">3</b><span>langues parlées</span></div>
+        <div class="stat card"><b data-count="3">3</b><span>pays de parcours</span></div>
+      </div>
+    </div>
+    <figure class="schema-card">
+      <div class="schema-top">
+        <h3>Une installation dimensionnée avec SahelWatt</h3>
+        <p>Maison familiale à Dakar · <a href="https://ahmat0009.github.io/sahelwatt/" target="_blank" rel="noopener">ouvrir l'application</a></p>
+      </div>
+      <div class="fig" id="schema" role="img" aria-label="Schéma unifilaire : le soleil éclaire un champ de 4 panneaux de 550 Wc, relié à un onduleur hybride de 3,5 kW, lui-même relié à 3 batteries de 25,6 V 100 Ah et à une maison qui consomme 4,49 kWh par jour"></div>
+    </figure>
+  </div>
+</section>
+
+<section id="competences" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Compétences</h2>
+      <p>Une base technique en électricité et en énergie solaire, complétée par le numérique et la communication.</p>
+    </div>
+    <div class="filters" data-target="skills" role="group" aria-label="Filtrer les compétences">
+      <button type="button" data-f="all" aria-pressed="true">Tout</button>
+      <button type="button" data-f="energie" aria-pressed="false"><svg class="ic"><use href="#i-bolt"/></svg>Énergie</button>
+      <button type="button" data-f="numerique" aria-pressed="false"><svg class="ic"><use href="#i-code"/></svg>Numérique</button>
+      <button type="button" data-f="com" aria-pressed="false"><svg class="ic"><use href="#i-mega"/></svg>Communication</button>
+    </div>
+    <div class="skills" id="skills">
+      <div class="skill card" data-c="energie"><span class="ic-box"><svg class="ic"><use href="#i-panel"/></svg></span><div><b>Dimensionnement photovoltaïque</b><span>Bilan, panneaux, batteries, onduleur et câbles</span><em class="tag">Appliqué dans SahelWatt</em></div></div>
+      <div class="skill card" data-c="energie"><span class="ic-box"><svg class="ic"><use href="#i-inverter"/></svg></span><div><b>Onduleurs hybrides</b><span>Programmation et paramétrage</span><em class="tag">Formation EWES</em></div></div>
+      <div class="skill card" data-c="energie"><span class="ic-box"><svg class="ic"><use href="#i-tools"/></svg></span><div><b>Installation et entretien solaire</b><span>Systèmes PV hybrides autonomes</span><em class="tag">Formation EWES</em></div></div>
+      <div class="skill card" data-c="energie"><span class="ic-box"><svg class="ic"><use href="#i-chip"/></svg></span><div><b>Électronique et circuits électriques</b><span>Analyse et montage de circuits</span><em class="tag">Licence GEER</em></div></div>
+      <div class="skill card" data-c="energie"><span class="ic-box"><svg class="ic"><use href="#i-gauge"/></svg></span><div><b>Exploitation et suivi d'équipements</b><span>Équipements de production et procédures de suivi</span><em class="tag">Immersion à l'ANACIM</em></div></div>
+      <div class="skill card" data-c="numerique"><span class="ic-box"><svg class="ic"><use href="#i-code"/></svg></span><div><b>Sites et applications web</b><span>Conception et mise en ligne</span><em class="tag">SahelWatt, site de l'ADERM</em></div></div>
+      <div class="skill card" data-c="numerique"><span class="ic-box"><svg class="ic"><use href="#i-monitor"/></svg></span><div><b>Outils informatiques</b><span>Logiciels techniques</span><em class="tag">Licence GEER</em></div></div>
+      <div class="skill card" data-c="numerique"><span class="ic-box"><svg class="ic"><use href="#i-grid"/></svg></span><div><b>Bureautique</b><span>Word, Excel, PowerPoint</span><em class="tag">Usage quotidien</em></div></div>
+      <div class="skill card" data-c="com"><span class="ic-box"><svg class="ic"><use href="#i-share"/></svg></span><div><b>Réseaux sociaux</b><span>Facebook et Instagram</span><em class="tag">AET-ESTM</em></div></div>
+      <div class="skill card" data-c="com"><span class="ic-box"><svg class="ic"><use href="#i-mega"/></svg></span><div><b>Supports visuels</b><span>Flyers, affiches, publications</span><em class="tag">AET-ESTM</em></div></div>
+      <div class="skill card" data-c="com"><span class="ic-box"><svg class="ic"><use href="#i-pen"/></svg></span><div><b>Rédaction</b><span>Annonces et communiqués officiels</span><em class="tag">AET-ESTM</em></div></div>
+      <div class="skill card" data-c="com"><span class="ic-box"><svg class="ic"><use href="#i-users"/></svg></span><div><b>Travail en équipe</b><span>Communication efficace et esprit d'équipe</span><em class="tag">Vie associative</em></div></div>
+    </div>
+    <div class="duo">
+      <div class="card">
+        <h3><svg class="ic"><use href="#i-globe"/></svg>Langues</h3>
+        <div class="langs">
+          <div class="lg"><strong>Français</strong><span>Expérimenté, C2</span><i><b style="width:100%"></b></i></div>
+          <div class="lg"><strong>Arabe</strong><span>Courant</span><i><b style="width:80%"></b></i></div>
+          <div class="lg"><strong>Anglais</strong><span>Opérationnel</span><i><b style="width:58%"></b></i></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3><svg class="ic"><use href="#i-heart"/></svg>Centres d'intérêt</h3>
+        <div class="likes">
+          <span class="chip"><svg class="ic"><use href="#i-ball"/></svg>Football et volley-ball</span>
+          <span class="chip"><svg class="ic"><use href="#i-music"/></svg>Musique, documentaires et culture</span>
+          <span class="chip"><svg class="ic"><use href="#i-users"/></svg>Vie associative</span>
+          <span class="chip"><svg class="ic"><use href="#i-game"/></svg>Jeux vidéo et Scrabble</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Parcours</h2>
+      <p>De N'Djamena à Dakar, en passant par Koudougou : une formation tournée vers l'énergie.</p>
+    </div>
+    <div class="paths">
+      <div>
+        <h3><span class="ic-box"><svg class="ic"><use href="#i-brief"/></svg></span>Expérience</h3>
+        <ol class="tl">
+          <li><div class="card">
+            <div class="tl-top"><h4>Chargé de communication</h4><span class="when">10/2025 – 10/2026</span></div>
+            <p class="org">AET-ESTM, Association des Étudiants Tchadiens à l'ESTM</p>
+            <p class="meta">Dakar · Contrat initiative emploi · 1 an 1 mois</p>
+            <ul>
+              <li>Gestion des réseaux sociaux de l'amicale (Facebook, Instagram)</li>
+              <li>Rédaction et diffusion des annonces et communiqués officiels</li>
+              <li>Création des supports visuels : flyers, affiches, publications</li>
+              <li>Renforcement de la visibilité de l'amicale au sein de l'ESTM</li>
+            </ul>
+          </div></li>
+          <li><div class="card">
+            <div class="tl-top"><h4>Immersion professionnelle</h4><span class="when">03/2025 – 04/2025</span></div>
+            <p class="org">ANACIM</p>
+            <p class="meta">Dakar · Contrat d'apprentissage · 2 mois</p>
+            <ul>
+              <li>Découverte de l'environnement technique de l'agence et initiation aux équipements et procédures de suivi</li>
+            </ul>
+          </div></li>
+        </ol>
+      </div>
+      <div>
+        <h3><span class="ic-box"><svg class="ic"><use href="#i-cap"/></svg></span>Formation</h3>
+        <ol class="tl">
+          <li><div class="card">
+            <div class="tl-top"><h4>Licence 3, Génie électrique et énergies renouvelables</h4><span class="when">10/2024 – 08/2027</span></div>
+            <p class="org">ESTM, École Supérieure de Technologie et de Management</p>
+            <p class="meta">Dakar · En cours</p>
+          </div></li>
+          <li><div class="card">
+            <div class="tl-top"><h4>Énergie solaire photovoltaïque hybride autonome</h4><span class="when">12/2025 – 01/2026</span></div>
+            <p class="org">EWES, Wendinmanegdé Électricité Sebgo</p>
+            <p class="meta">Koudougou, Burkina Faso</p>
+            <ul>
+              <li>Dimensionnement des composants solaires, installation et entretien</li>
+              <li>Programmation des onduleurs hybrides (PV hybride)</li>
+            </ul>
+          </div></li>
+          <li><div class="card">
+            <div class="tl-top"><h4>Baccalauréat, série scientifique (D)</h4><span class="when">10/2022 – 07/2023</span></div>
+            <p class="org">Lycée Ibnou Cina</p>
+            <p class="meta">N'Djamena · Mention Assez Bien</p>
+          </div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Projets</h2>
+      <p>Des outils et des sites réalisés pour de vrais usages, entre le Sénégal et le Tchad.</p>
+    </div>
+    <div class="filters" data-target="projectList" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-f="all" aria-pressed="true">Tous</button>
+      <button type="button" data-f="energie" aria-pressed="false"><svg class="ic"><use href="#i-sun"/></svg>Énergie</button>
+      <button type="button" data-f="web" aria-pressed="false"><svg class="ic"><use href="#i-code"/></svg>Web</button>
+      <button type="button" data-f="com" aria-pressed="false"><svg class="ic"><use href="#i-mega"/></svg>Communication</button>
+    </div>
+    <div class="projects" id="projectList">
+      <article class="project wide card" data-c="energie web">
+        <a class="shot" href="https://ahmat0009.github.io/sahelwatt/" target="_blank" rel="noopener" aria-label="Ouvrir SahelWatt">
+          <div class="shot-bar"><i></i><i></i><i></i><span>ahmat0009.github.io/sahelwatt</span></div>
+          <img src="sahelwatt.jpg" alt="Écran Dimensionnement de SahelWatt : champ de 2,2 kWc, batteries de 7,7 kWh, onduleur de 3,5 kW et schéma de l'installation" width="800" height="500">
+        </a>
+        <div class="p-body">
+          <div class="p-top"><span class="status">En ligne</span></div>
+          <h3>SahelWatt</h3>
+          <p>Une application web qui part des appareils d'un client pour calculer toute l'installation solaire autonome, puis produire le devis en FCFA, euro, dollar ou yuan, avec le montant en lettres et l'export PDF. Elle fonctionne sur téléphone et ordinateur, même hors connexion.</p>
+          <div class="techs"><span>Dimensionnement PV</span><span>Devis multi-devises</span><span>HTML · CSS · JavaScript</span><span>GitHub Pages</span></div>
+          <div class="p-links">
+            <a class="btn btn-gold" href="https://ahmat0009.github.io/sahelwatt/" target="_blank" rel="noopener">Ouvrir SahelWatt<svg class="ic"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-glass" href="https://github.com/ahmat0009/sahelwatt" target="_blank" rel="noopener">Voir le code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project card" data-c="web">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet">
+            <rect x="70" y="18" width="260" height="166" rx="12" class="soft"/>
+            <rect x="70" y="18" width="260" height="166" rx="12" class="ink"/>
+            <path d="M70 42H330" class="ink"/>
+            <circle cx="86" cy="30" r="3.5" class="fill"/><circle cx="98" cy="30" r="3.5" class="fill"/><circle cx="110" cy="30" r="3.5" class="fill"/>
+            <circle cx="104" cy="74" r="14" class="gold"/>
+            <path d="M128 68H220M128 82H190M262 72H312" class="ink"/>
+            <rect x="88" y="108" width="68" height="56" rx="6" class="ink"/><rect x="166" y="108" width="68" height="56" rx="6" class="ink"/><rect x="244" y="108" width="68" height="56" rx="6" class="ink"/>
+            <path d="M98 120h48v18H98zM122 120v18M176 120h48v18h-48zM200 120v18M254 120h48v18h-48zM278 120v18M98 150H140M176 150H218M254 150H296" class="ink"/>
+          </svg>
+        </div>
+        <div class="p-body">
+          <div class="p-top"><span class="status wip">En cours</span></div>
+          <h3>Site officiel de l'ADERM – Tchad</h3>
+          <p>Conception et réalisation du site web de l'agence, avec un portfolio qui présente ses projets.</p>
+          <div class="techs"><span>Site vitrine</span><span>Portfolio de projets</span><span>Responsive</span></div>
+        </div>
+      </article>
+
+      <article class="project card" data-c="com">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet">
+            <g transform="rotate(-6 150 105)">
+              <rect x="86" y="20" width="124" height="166" rx="8" class="soft"/><rect x="86" y="20" width="124" height="166" rx="8" class="ink"/>
+              <circle cx="148" cy="68" r="26" class="gold"/>
+              <path d="M104 114H192M104 128H170" class="ink"/>
+              <rect x="104" y="144" width="40" height="26" rx="4" class="fill"/>
+              <path d="M154 150H192M154 162H182" class="ink"/>
+            </g>
+            <g transform="rotate(5 260 105)">
+              <rect x="196" y="24" width="124" height="166" rx="8" class="soft"/><rect x="196" y="24" width="124" height="166" rx="8" class="ink"/>
+              <path d="M212 44H290M212 56H304M212 68H280M214 114H232l6-10 8 20 8-20 8 20 6-10H286M286 102v24M294 108v12M294 114H306V144H214V114M212 162H304M212 174H270" class="ink"/>
+            </g>
+          </svg>
+        </div>
+        <div class="p-body">
+          <div class="p-top"><span class="status">Réalisés</span></div>
+          <h3>Supports de communication et documents</h3>
+          <p>Flyers, affiches et publications pour l'AET-ESTM, dont la journée « Sortie Détente », et documents techniques illustrés : exposé de plus de 20 pages sur les dipôles électriques, corrigé de thermodynamique (cycles de Rankine, frigorifique et Brayton).</p>
+          <div class="techs"><span>Flyers et affiches</span><span>Réseaux sociaux</span><span>Documents techniques</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Services</h2>
+      <p>Pour les particuliers, les entreprises et les associations qui veulent passer au solaire ou mieux se faire connaître.</p>
+    </div>
+    <div class="services">
+      <div class="svc card">
+        <span class="ic-box"><svg class="ic"><use href="#i-sun"/></svg></span>
+        <h3>Étude et devis solaires</h3>
+        <p>Je pars de vos appareils pour dimensionner une installation autonome adaptée à votre site.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>Bilan énergétique</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Choix des panneaux, batteries et onduleur</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Note de calcul et devis chiffré</li>
+        </ul>
+        <span class="proof">Avec SahelWatt, mon application</span>
+      </div>
+      <div class="svc card">
+        <span class="ic-box"><svg class="ic"><use href="#i-code"/></svg></span>
+        <h3>Sites web</h3>
+        <p>Des sites vitrines et des portfolios clairs, lisibles sur téléphone et faciles à mettre à jour.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>Présentation de votre activité</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Galerie de projets</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Mise en ligne</li>
+        </ul>
+        <span class="proof">Comme le site de l'ADERM – Tchad</span>
+      </div>
+      <div class="svc card">
+        <span class="ic-box"><svg class="ic"><use href="#i-mega"/></svg></span>
+        <h3>Supports de communication</h3>
+        <p>Des visuels soignés pour vos événements, vos annonces et vos réseaux sociaux.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg>Flyers et affiches</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Publications Facebook et Instagram</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Documents techniques illustrés</li>
+        </ul>
+        <span class="proof">Comme pour l'AET-ESTM</span>
+      </div>
+    </div>
+    <div class="cta-row"><a class="btn btn-gold" href="#contact">Demander un devis<svg class="ic"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap contact">
+    <div class="contact-text">
+      <h2 class="grad">Travaillons ensemble</h2>
+      <p>Un stage, un projet solaire ou un site web ? Écrivez-moi ou appelez-moi. Je peux échanger en français, en arabe ou en anglais.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-gold" href="mailto:ahmatbahar@icloud.com"><svg class="ic"><use href="#i-mail"/></svg>Écrire un e-mail</a>
+        <a class="btn btn-glass" href="https://wa.me/221776880337" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>WhatsApp</a>
+      </div>
+    </div>
+    <ul class="clist card">
+      <li><span class="ic-box"><svg class="ic"><use href="#i-mail"/></svg></span><div><small>E-mail</small><a href="mailto:ahmatbahar@icloud.com">ahmatbahar@icloud.com</a></div><button class="copy" type="button" data-copy="ahmatbahar@icloud.com"><svg class="ic"><use href="#i-copy"/></svg><span>Copier</span></button></li>
+      <li><span class="ic-box"><svg class="ic"><use href="#i-phone"/></svg></span><div><small>Téléphone</small><a href="tel:+221776880337">+221 77 688 03 37</a></div><button class="copy" type="button" data-copy="+221 77 688 03 37"><svg class="ic"><use href="#i-copy"/></svg><span>Copier</span></button></li>
+      <li><span class="ic-box"><svg class="ic"><use href="#i-in"/></svg></span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/ahmat-bahar-issack" target="_blank" rel="noopener">ahmat-bahar-issack</a></div></li>
+      <li><span class="ic-box"><svg class="ic"><use href="#i-git"/></svg></span><div><small>GitHub</small><a href="https://github.com/ahmat0009" target="_blank" rel="noopener">ahmat0009</a></div></li>
+      <li><span class="ic-box"><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Adresse</small><strong>Dakar, Sénégal</strong></div></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Ahmat Bahar Issack</span>
+    <nav aria-label="Liens"><a href="https://ahmat0009.github.io/sahelwatt/" target="_blank" rel="noopener">SahelWatt</a><a href="https://www.linkedin.com/in/ahmat-bahar-issack" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ahmat0009" target="_blank" rel="noopener">GitHub</a><a href="#accueil">Haut de page</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Fond : réseau électrique avec impulsions dorées */
+  const cv = document.getElementById('net'), ctx = cv.getContext('2d');
+  let W = 0, H = 0, nodes = [], pulses = [], raf = 0, running = !document.hidden;
+  const LINK = 150;
+  const glow = document.createElement('canvas');
+  glow.width = glow.height = 40;
+  {
+    const g = glow.getContext('2d'), rg = g.createRadialGradient(20, 20, 0, 20, 20, 20);
+    rg.addColorStop(0, 'rgba(255,236,180,1)'); rg.addColorStop(.25, 'rgba(242,167,59,.9)'); rg.addColorStop(1, 'rgba(242,167,59,0)');
+    g.fillStyle = rg; g.fillRect(0, 0, 40, 40);
+  }
+  const resize = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    W = innerWidth; H = innerHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cv.style.width = W + 'px'; cv.style.height = H + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(72, Math.max(24, W * H / 21000)));
+    nodes = Array.from({length: n}, () => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .22, vy: (Math.random() - .5) * .22, r: Math.random() * 1.6 + .9}));
+    pulses = [];
+  };
+  const frame = () => {
+    ctx.clearRect(0, 0, W, H);
+    for (const p of nodes) {
+      if (!reduce) { p.x += p.vx; p.y += p.vy; }
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+    }
+    ctx.lineWidth = 1;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
+        if (d2 < LINK * LINK) {
+          ctx.strokeStyle = `rgba(53,208,186,${((1 - Math.sqrt(d2) / LINK) * .28).toFixed(3)})`;
+          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+        }
+      }
+    }
+    ctx.fillStyle = 'rgba(170,232,222,.75)';
+    for (const p of nodes) { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill(); }
+    if (!reduce && pulses.length < 16 && Math.random() < .09) {
+      const a = nodes[(Math.random() * nodes.length) | 0];
+      const near = nodes.filter(b => b !== a && Math.hypot(a.x - b.x, a.y - b.y) < LINK);
+      if (near.length) pulses.push({a, b: near[(Math.random() * near.length) | 0], t: 0, sp: .01 + Math.random() * .014});
+    }
+    for (let k = pulses.length - 1; k >= 0; k--) {
+      const q = pulses[k];
+      q.t += q.sp;
+      if (q.t >= 1 || Math.hypot(q.a.x - q.b.x, q.a.y - q.b.y) > LINK) { pulses.splice(k, 1); continue; }
+      const x = q.a.x + (q.b.x - q.a.x) * q.t, y = q.a.y + (q.b.y - q.a.y) * q.t;
+      ctx.drawImage(glow, x - 10, y - 10, 20, 20);
+    }
+    if (running && !reduce) raf = requestAnimationFrame(frame);
+  };
+  resize(); frame();
+  let rt = 0;
+  addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { resize(); if (reduce || !running) frame(); }, 150); });
+  document.addEventListener('visibilitychange', () => {
+    running = !document.hidden;
+    cancelAnimationFrame(raf);
+    if (running && !reduce) raf = requestAnimationFrame(frame);
+  });
+
+  /* Texte qui s'écrit */
+  const roles = ['dimensionne des installations solaires', 'programme des onduleurs hybrides', 'crée des sites et des applications web', 'conçois des supports de communication'];
+  const typed = document.getElementById('typed');
+  let ri = 0, ci = roles[0].length, del = true;
+  const type = () => {
+    const w = roles[ri];
+    if (del) {
+      ci--; typed.textContent = w.slice(0, ci);
+      if (ci === 0) { del = false; ri = (ri + 1) % roles.length; }
+      setTimeout(type, 32);
+    } else {
+      const n = roles[ri]; ci++; typed.textContent = n.slice(0, ci);
+      if (ci === n.length) { del = true; setTimeout(type, 2200); return; }
+      setTimeout(type, 62);
+    }
+  };
+  if (!reduce) setTimeout(type, 2600);
+
+  /* Menu mobile */
+  const menuBtn = document.getElementById('menuBtn'), links = document.getElementById('links');
+  menuBtn.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  links.addEventListener('click', e => { if (e.target.closest('a')) { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); } });
+
+  /* Section active dans le menu */
+  const navLinks = [...links.querySelectorAll('a')];
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) navLinks.forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + en.target.id)));
+    });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+
+  /* Filtres */
+  document.querySelectorAll('.filters').forEach(group => {
+    const list = document.getElementById(group.dataset.target);
+    group.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      group.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      const f = b.dataset.f;
+      list.querySelectorAll('[data-c]').forEach(it => { it.hidden = f !== 'all' && !it.dataset.c.split(' ').includes(f); });
+    });
+  });
+
+  /* Compteurs */
+  const counters = document.querySelectorAll('[data-count]');
+  if (!reduce) {
+    const co = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        co.unobserve(en.target);
+        const el = en.target, end = +el.dataset.count, t0 = performance.now();
+        const tick = now => { const k = Math.min(1, (now - t0) / 900); el.textContent = String(Math.round(end * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      });
+    }, {threshold: .6});
+    counters.forEach(c => co.observe(c));
+  }
+
+  /* Schéma unifilaire */
+  const fig = document.getElementById('schema');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const T = (x, y, s, cls, a) => `<text x="${x}" y="${y}" class="${cls}" text-anchor="${a || 'start'}">${esc(s)}</text>`;
+  const sun = (cx, cy, r) => {
+    let g = `<circle cx="${cx}" cy="${cy}" r="${r}" class="sun"/>`;
+    for (let i = 0; i < 8; i++) {
+      const an = i * Math.PI / 4, r1 = r + 6, r2 = r + 13;
+      g += `<line x1="${cx + r1 * Math.cos(an)}" y1="${cy + r1 * Math.sin(an)}" x2="${cx + r2 * Math.cos(an)}" y2="${cy + r2 * Math.sin(an)}" class="ray-s"/>`;
+    }
+    return g;
+  };
+  const pv = (cx, cy, cols, rows, w, h) => {
+    const gap = 4, tw = cols * w + (cols - 1) * gap, th = rows * h + (rows - 1) * gap;
+    let g = '';
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      const x = cx - tw / 2 + c * (w + gap), y = cy - th / 2 + r * (h + gap);
+      g += `<rect x="${x}" y="${y}" width="${w}" height="${h}" class="panel"/><path d="M${x + w / 2} ${y}V${y + h}M${x} ${y + h / 3}H${x + w}M${x} ${y + 2 * h / 3}H${x + w}" class="cell"/>`;
+    }
+    return g;
+  };
+  const inverter = (cx, cy, s) => {
+    const x = cx - s / 2, y = cy - s / 2;
+    return `<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="6" class="box"/><path d="M${x + 6} ${y + s - 6}L${x + s - 6} ${y + 6}" class="thin"/><path d="M${x + 9} ${y + 14}h13M${x + 9} ${y + 19}h13" class="thin"/><path d="M${x + s - 24} ${y + s - 13}q3.5 -6 7 0t7 0" class="thin"/>`;
+  };
+  const battery = (cx, cy) => {
+    let g = '';
+    [[-9, 30, 2], [-3, 16, 4.5], [5, 30, 2], [11, 16, 4.5]].forEach(([dy, w, sw]) => {
+      g += `<line x1="${cx - w / 2}" y1="${cy + dy}" x2="${cx + w / 2}" y2="${cy + dy}" class="plate" stroke-width="${sw}"/>`;
+    });
+    return g + T(cx - 22, cy - 4, '+', 'pm', 'middle') + T(cx - 22, cy + 16, '−', 'pm', 'middle');
+  };
+  const house = (cx, cy) => {
+    const x = cx - 30, y = cy - 30;
+    return `<path d="M${x} ${y + 24}L${cx} ${y}L${x + 60} ${y + 24}V${y + 58}H${x}Z" class="box"/><rect x="${cx - 7}" y="${y + 38}" width="14" height="20" class="door"/><circle cx="${cx}" cy="${y + 26}" r="4.5" class="bulb"/>`;
+  };
+  const draw = () => {
+    const Wd = fig.clientWidth, wide = Wd >= 600, Hd = wide ? 290 : 500;
+    if (fig.style.height !== Hd + 'px') fig.style.height = Hd + 'px';
+    let s = '';
+    if (wide) {
+      const m = 20, iw = Wd - 2 * m;
+      const xs = m + iw * 0.06, xp = m + iw * 0.29, xi = m + iw * 0.56, xh = m + iw * 0.87, yb = 118, ybat = 236;
+      s += `<path d="M${xs + 26} ${yb}H${xp - 66}" class="photon"/><path d="M${xp + 62} ${yb}H${xi - 34}" class="flow"/><path d="M${xi + 34} ${yb}H${xh - 36}" class="flow"/><path d="M${xi} ${yb + 32}V${ybat - 12}" class="flow"/>`;
+      s += sun(xs, yb, 17) + pv(xp, yb, 4, 1, 26, 42) + inverter(xi, yb, 62) + battery(xi, ybat) + house(xh, yb);
+      s += T(xs, yb + 50, 'Soleil', 'lb', 'middle') + T(xs, yb + 68, '4,7 kWh/m²/j', 'sm', 'middle');
+      s += T(xp, yb + 46, 'Champ PV', 'lb', 'middle') + T(xp, yb + 64, '4 × 550 Wc · 2,2 kWc', 'sm', 'middle');
+      s += T(xi, yb - 60, 'Onduleur hybride 3,5 kW', 'lb', 'middle') + T(xi, yb - 42, 'MPPT intégré · 24 V', 'sm', 'middle');
+      s += T(xi + 30, ybat - 4, 'Batteries LiFePO4', 'lb') + T(xi + 30, ybat + 14, '3 × 25,6 V 100 Ah · 7,7 kWh', 'sm');
+      s += T(xh, yb + 46, 'Maison', 'lb', 'middle') + T(xh, yb + 64, '4,49 kWh/j · pointe 907 W', 'sm', 'middle');
+      s += T((xp + 62 + xi - 34) / 2, yb - 10, '4 mm²', 'cb', 'middle') + T((xi + 34 + xh - 36) / 2, yb - 10, '2,5 mm²', 'cb', 'middle') + T(xi - 12, (yb + 32 + ybat - 12) / 2 + 5, '50 mm²', 'cb', 'end');
+    } else {
+      const cx = 50, lx = 104, y = {s: 34, p: 128, i: 238, b: 346, h: 448};
+      s += `<path d="M${cx} ${y.s + 26}V${y.p - 36}" class="photon"/><path d="M${cx} ${y.p + 34}V${y.i - 30}" class="flow"/><path d="M${cx} ${y.i + 30}V${y.b - 12}" class="flow"/><path d="M${cx - 30} ${y.i}H14V${y.h + 12}H${cx - 30}" class="flow"/>`;
+      s += sun(cx, y.s, 15) + pv(cx, y.p, 2, 2, 24, 30) + inverter(cx, y.i, 56) + battery(cx, y.b) + house(cx, y.h);
+      s += T(lx, y.s - 2, 'Soleil', 'lb') + T(lx, y.s + 16, '4,7 kWh/m²/j', 'sm');
+      s += T(lx, y.p - 2, 'Champ PV : 4 × 550 Wc', 'lb') + T(lx, y.p + 16, '2,2 kWc · câble 4 mm²', 'sm');
+      s += T(lx, y.i - 2, 'Onduleur hybride 3,5 kW', 'lb') + T(lx, y.i + 16, 'MPPT intégré · 24 V', 'sm');
+      s += T(lx, y.b - 2, 'Batteries LiFePO4', 'lb') + T(lx, y.b + 16, '3 × 25,6 V 100 Ah · 7,7 kWh', 'sm');
+      s += T(lx, y.h - 2, 'Maison : 4,49 kWh/j', 'lb') + T(lx, y.h + 16, 'pointe 907 W · câble 2,5 mm²', 'sm');
+    }
+    fig.innerHTML = `<svg class="schema" viewBox="0 0 ${Wd} ${Hd}" aria-hidden="true">${s}</svg>`;
+  };
+  const schemaObserver = new ResizeObserver(draw);
+  schemaObserver.observe(fig);
+  draw();
+
+  /* Copier */
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    const label = b.querySelector('span');
+    const done = msg => { label.textContent = msg; setTimeout(() => { label.textContent = 'Copier'; }, 1800); };
+    const fallback = () => {
+      const a = b.parentElement.querySelector('a');
+      const r = document.createRange(); r.selectNodeContents(a);
+      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      done('Sélectionné');
+    };
+    try { navigator.clipboard.writeText(b.dataset.copy).then(() => done('Copié'), fallback); } catch (err) { fallback(); }
+  });
+
+  const yr = document.getElementById('year');
+  if (yr) yr.textContent = String(new Date().getFullYear());
+}
+</script>
+
+</body></html>
